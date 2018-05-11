@@ -6,3 +6,4 @@ Welcome to the yosys-tetris wiki!
 * [[What is Yosys]]
 * [[Installing Yosys]]
 * [[Project objective]]
+* [[Feedback]]
