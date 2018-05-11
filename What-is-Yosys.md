@@ -18,6 +18,6 @@ Yosys is a framework for Verilog RTL synthesis. It currently has extensive Veril
 
 ### Yosys info and community
 
-Homepage: http://www.clifford.at/yosys/
-Github: https://github.com/YosysHQ/yosys
-Reddit: https://www.reddit.com/r/yosys/
+* Homepage: http://www.clifford.at/yosys/
+* Github: https://github.com/YosysHQ/yosys
+* Reddit: https://www.reddit.com/r/yosys/
