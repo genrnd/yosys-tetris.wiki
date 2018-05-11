@@ -20,6 +20,7 @@ Initially we have installed **Yosys** commit `dd5fab69c135135fa46b6325a39c184a2d
 
 that stated `synth_intel` command presence. We tried that, but had compilation error with **abc** tool. **Abc** tool is being used for technology mapping of Yosys's internal gate library to a target architecture. It is, actually, **berkeley-abc** and is a part of **Yosys**. Compilation error were caused by command
 * hg clone https://bitbucket.org/alanmi/abc
+
 which is legal, but the repository has been moved from **Bitbucket** to **GitHub** for that time...
 * https://github.com/berkeley-abc/abc
 
