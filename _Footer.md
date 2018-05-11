@@ -1,0 +1,1 @@
+[Return to wiki home](https://github.com/genrnd/yosys-tetris/wiki)
