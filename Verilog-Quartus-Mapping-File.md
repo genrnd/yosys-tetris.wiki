@@ -1,4 +1,4 @@
-**Verilog Quartus Mapping File** (.vqm) is an output netlist file after successfull `synth_intel` command run.
+**Verilog Quartus Mapping File** (.vqm) is an output netlist file that you got after successfull `synth_intel` command run.
 
 ### Information from old Altera help documentation:
 > An ASCII text file (with the the extension .vqm) that is generated either by using the Synplicity Synplify software or by the Quartus® II software when you turn on Incremental Synthesis in the Synthesis page in the Settings dialog box (Assignments menu), and then compile the design. A VQM File is an atom-based Verilog HDL netlist file that defines all logic for a Synplify design or for a particular compilation focus when used as a part of an incremental compilation, using a subset of Verilog HDL constructs.
