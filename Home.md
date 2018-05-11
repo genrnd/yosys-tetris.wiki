@@ -1,9 +1,10 @@
 ### Table of contents
 
 * Wiki Home (this page)
-* [[What is Yosys]]
-* [[Installing Yosys]]
 * [[Project brief]]
+* [[What is Yosys]]
+  * [[Installing Yosys]]
+  * [[Our Yosys setup]]
 * [[Verilog Quartus Mapping File]]
 * [[VQM netlist example]]
 * [[Feedback]]
