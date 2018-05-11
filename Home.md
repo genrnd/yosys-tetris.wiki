@@ -6,5 +6,5 @@
   * [[Installing Yosys]]
   * [[Our Yosys setup]]
 * [[Verilog Quartus Mapping File]]
-* [[VQM netlist example]]
+  * [[VQM netlist example]]
 * [[Feedback]]
