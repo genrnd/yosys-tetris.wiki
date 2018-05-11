@@ -10,6 +10,3 @@ make install
 ```
 make test
 ```
-### More information
-
-See https://github.com/YosysHQ/
