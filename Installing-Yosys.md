@@ -11,9 +11,7 @@ make install
 make test
 ```
 You will also need latest **Icarus Verilog** to run the tests
-```
-https://github.com/steveicarus/iverilog
-```
+* https://github.com/steveicarus/iverilog
 
 ### Our setup
 Initially we have installed **Yosys** commit `dd5fab69c135135fa46b6325a39c184a2ddc6156` but haven't found `synth_intel` command there. We have found earlier commit
@@ -21,11 +19,8 @@ Initially we have installed **Yosys** commit `dd5fab69c135135fa46b6325a39c184a2d
 * 9ac560f 2018-01-09 18:42:19 +0100  Add "dffinit -highlow" and fix synth_intel [Clifford Wolf]
 
 that stated `synth_intel` command presence. We tried that, but had compilation error with **abc** tool. It is, actually, **berkeley-abc** and is a part of **Yosys**. Compilation error were caused by command
-```
-hg clone https://bitbucket.org/alanmi/abc
-```
+* hg clone https://bitbucket.org/alanmi/abc
 which is legal, but the repository has been moved from **Bitbucket** to **GitHub** for that time...
-
 * https://github.com/berkeley-abc/abc
 
 So, we chosen to pull commit `37504a4` of **abc**, make that, and set `ABCEXTERNAL` parameter in Yosys' Makefile
