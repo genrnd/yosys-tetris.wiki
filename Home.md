@@ -6,4 +6,6 @@ Welcome to the yosys-tetris wiki!
 * [[What is Yosys]]
 * [[Installing Yosys]]
 * [[Project objective]]
+* [[Verilog Quartus Mapping File]]
+* [[VQM netlist example]]
 * [[Feedback]]
