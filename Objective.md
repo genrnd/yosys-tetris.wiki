@@ -6,5 +6,4 @@ We start by existing "yafpgatetris" project by johan92:
 * http://habrahabr.ru/post/247535/ - project article (in Russian)
 * http://www.youtube.com/watch?v=I6k_7Kwuilw - video demonstaration
 
-This fork is an adaptation of original tetris for Yosys framework.
-Our aim is to use Yosys' `synth_intel` command to synthesize the project for Intel Cyclone V FPGA.
+This fork is an adaptation of original tetris for Yosys framework. We will utilize Yosys' `synth_intel` command to synthesize the project for Intel Cyclone V FPGA.
