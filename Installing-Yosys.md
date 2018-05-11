@@ -10,6 +10,10 @@ make install
 ```
 make test
 ```
+You will also need latest **Icarus Verilog** to run the tests
+```
+https://github.com/steveicarus/iverilog
+```
 
 ### Our setup
 Initially we have installed **Yosys** commit `dd5fab69c135135fa46b6325a39c184a2ddc6156` but haven't found `synth_intel` command there. We have found earlier commit
