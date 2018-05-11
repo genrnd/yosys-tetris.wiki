@@ -1,5 +1,5 @@
 ### Welcome to the yosys-tetris wiki!
 
-* Wiki home (this page)
+* Wiki Home (this page)
 * [[What is Yosys]]
 * [[Installing Yosys]]
