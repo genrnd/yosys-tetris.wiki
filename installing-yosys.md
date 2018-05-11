@@ -9,4 +9,6 @@ make install
 ```
 make test
 ```
-## More information - see https://github.com/YosysHQ/
+## More information
+
+See https://github.com/YosysHQ/
