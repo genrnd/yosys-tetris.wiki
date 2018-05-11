@@ -3,7 +3,7 @@
 * Wiki Home (this page)
 * [[What is Yosys]]
 * [[Installing Yosys]]
-* [[Project objective]]
+* [[Project brief]]
 * [[Verilog Quartus Mapping File]]
 * [[VQM netlist example]]
 * [[Feedback]]
