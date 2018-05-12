@@ -1,1 +1,1 @@
-## in development
+yosys-tetris project is in development
