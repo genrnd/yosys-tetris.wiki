@@ -6,6 +6,7 @@
 * [[What is Yosys]]
   * [[Installing Yosys]]
   * [[Our Yosys setup]]
-* [[Verilog Quartus Mapping File]]
+* [[VQM file]]
   * [[VQM netlist example]]
+  * [[Importing VQM to Quartus]]
 * [[Links]]
