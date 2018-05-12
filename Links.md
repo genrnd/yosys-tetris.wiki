@@ -4,6 +4,10 @@
 * Github: https://github.com/YosysHQ/yosys
 * Reddit: https://www.reddit.com/r/yosys/
 
-### Community discussions inspired by this project:
+### Community discussions inspired by this project
 
 * https://www.reddit.com/r/yosys/comments/8eyu3s/generating_partial_netlist_with_yosys/
+
+### Thanks
+
+* to Strogonov Andrey, author of "Verilog project implementation in the basis of Intel FPGA using Yosys synthesis tool" article, https://elibrary.ru/item.asp?id=29906602
