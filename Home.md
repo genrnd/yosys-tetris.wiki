@@ -4,6 +4,7 @@
 * [[Project brief]]
   * [[Initial analisys]]
   * [[Memory types]]
+  * [[Project planning]]
   * [[Project status]]
 * [[What is Yosys]]
   * [[Installing Yosys]]
