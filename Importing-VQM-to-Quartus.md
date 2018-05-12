@@ -8,6 +8,6 @@ The problem is that all netlist ports get IO buffers, assuming that it will conn
 
 > I've now added an option for this in commit b4c1d30. Now you can disable inference of IO buffers with `synth_intel -noiopads`
 
-After that, we can simply include Yosys-generated VQM netlist in latest Quartus as an ordinary project source file and connect it with other project modules.
+After that, we can simply include Yosys-generated VQM netlist in latest Quartus as an ordinary project source file and connect it with other project modules. Example below shows RTL view of project, that includes PLL and [this](https://github.com/genrnd/yosys-tetris/wiki/VQM-netlist-example) Yosys-generated VQM netlist.
 
 [[Screenshot_from_2018-04-18_18-04-13.png]]
