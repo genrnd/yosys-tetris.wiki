@@ -6,7 +6,7 @@
 * code extensively uses SystemVerilog features like enums, typedefs
 * game data is mostly stored in multi-dimentional packed arrays, which is also a SystemVerilog-only feature
 
-Many SystemVerilog features have no or limited support in **Yosys**. Hardware primitives like PLLs, tristate IO buffers are not supported: 
+Many SystemVerilog features have no or limited support in **Yosys**. Hardware primitives like PLLs, tristate IO buffers are not supported. Supported multi-dimentional memory type is very restrictive compared to packed arrays: 
 
 * https://github.com/YosysHQ/yosys/issues/248
 * https://www.reddit.com/r/yosys/comments/2cq8ip/multidimensional_arrays_in_verilog/
