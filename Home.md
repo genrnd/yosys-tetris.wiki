@@ -8,5 +8,6 @@
   * [[Our Yosys setup]]
 * [[VQM file]]
   * [[VQM netlist example]]
+  * [[Commands to generate VQM]]
   * [[Importing VQM to Quartus]]
 * [[Links]]
