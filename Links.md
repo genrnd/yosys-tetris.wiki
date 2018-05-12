@@ -10,4 +10,4 @@
 
 ### Thanks
 
-* to Strogonov Andrey, author of "Verilog project implementation in the basis of Intel FPGA using Yosys synthesis tool" article, https://elibrary.ru/item.asp?id=29906602
+* to Strogonov Andrey, author of ["Verilog project implementation in the basis of Intel FPGA using Yosys synthesis tool"](https://elibrary.ru/item.asp?id=29906602) article
