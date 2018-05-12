@@ -2,6 +2,8 @@
 
 * Wiki Home (this page)
 * [[Project brief]]
+  * [[Initial analisys]]
+  * [[Memory types]]
   * [[Project status]]
 * [[What is Yosys]]
   * [[Installing Yosys]]
