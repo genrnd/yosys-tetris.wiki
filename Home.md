@@ -7,4 +7,4 @@
   * [[Our Yosys setup]]
 * [[Verilog Quartus Mapping File]]
   * [[VQM netlist example]]
-* [[Feedback]]
+* [[Links]]
