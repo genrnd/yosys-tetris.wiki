@@ -10,4 +10,4 @@ Detailed task list and status:
 - [ ] synthesize with Yosys
 - [ ] import VQM netlist and compile with Quartus
 - [ ] compare project resource utilization when synthesizing in Quartus and in Yosys
-- [ ] documantation, wikis, other
+- [ ] documеntation, wikis, other
