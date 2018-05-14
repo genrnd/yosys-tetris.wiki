@@ -3,7 +3,6 @@
 * Wiki Home (this page)
 * [[Project brief]]
   * [[Initial analisys]]
-  * [[Project planning]]
   * [[Project status]]
 * [[What is Yosys]]
   * [[Installing Yosys]]
