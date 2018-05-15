@@ -12,7 +12,7 @@ Most modifications refer to lack of support for multi-dimentional and composite 
 ```
 This memory type is very restrictive. Particularly, memories can't be sliced. This forced us to flatten almost all SystemVerilog packed arrays to one-dimentional Verilog-style vectors. That is not a rewarding job.
 
-Linmited support for multi-dimentional and composite data types decreases relevance of using **Yosys** for larger projects.
+Limited support for multi-dimentional and composite data types decreases relevance of using **Yosys** for larger projects.
 
 ### enums
 
