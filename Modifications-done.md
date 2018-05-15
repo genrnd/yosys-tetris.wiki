@@ -8,7 +8,7 @@ Most modifications refer to lack of support for multi-dimentional and composite 
     mem[a][b] <= c;
   end
 ```
-:warning::warning::warning: Space between square brackets is mandatory
+:warning: Space between square brackets is mandatory
 
 This memory type is very restrictive. Particularly, memories can't be sliced. This forced us to flatten all SystemVerilog packed arrays to one-dimentional Verilog-style vectors. That is not a rewarding job.
 
