@@ -4,6 +4,7 @@
 * [[Project brief]]
   * [[Initial analisys]]
   * [[Project status]]
+* [[Modifications done]]
 * [[What is Yosys]]
   * [[Installing Yosys]]
   * [[Our Yosys setup]]
