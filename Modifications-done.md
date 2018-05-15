@@ -8,8 +8,6 @@ Most modifications refer to lack of support for multi-dimentional and composite 
     mem[a][b] <= c;
   end
 ```
-:warning: Space between square brackets is mandatory for **Yosys**
-
 This memory type is very restrictive. Particularly, memories can't be sliced. This forced us to flatten all SystemVerilog packed arrays to one-dimentional Verilog-style vectors. That is not a rewarding job.
 
 Linmited support for multi-dimentional and composite data types decreases relevance of using **Yosys** for larger projects.
