@@ -1,4 +1,4 @@
-`ip_cores/`  - vga and ps2 keyboarsd sources
+`ip_cores/`  - vga and ps2 keyboard sources
 
 `megafunctions/` - pll sources
 
@@ -8,7 +8,7 @@
 
 `quartus-tetris.qpf`,
 `quartus-tetris.qsf`,
-`quartus-tetris.sdc`  - project variant when Quartus does synthesize all souces
+`quartus-tetris.sdc`  - project variant when Quartus does synthesize all souuces
 
 `yosys-tetris.qpf`,
 `yosys-tetris.qsf`,
