@@ -1,6 +1,9 @@
 **ip_cores/**  - vga and ps2 keyboarsd sources
+
 **megafunctions/** - pll sources
+
 **string_stuff/**  - ROM utilites
+
 **quartus-tetris/**  - tetris RTL sources
 
 **quartus-tetris.qpf**
