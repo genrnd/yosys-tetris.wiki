@@ -1,6 +1,6 @@
 ### yosys-tetris project is "in development"
 
-Currently Yosys sucessfully analyzes all project files using Verilog-2005 frontend, makes design hyerarchy and some optimization passes. It get stuck on
+Currently Yosys sucessfully analyzes all project files using Verilog-2005 frontend, makes design hierarchy and some optimization passes. It get stuck on
 ```
 19.9.5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 ```
