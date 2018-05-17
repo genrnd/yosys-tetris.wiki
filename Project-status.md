@@ -1,6 +1,14 @@
-yosys-tetris project is "in development"
+### yosys-tetris project is "in development"
 
-Detailed task list and status:
+Currently Yosys sucessfully analyzes all project files using Verilog-2005 frontend, makes design hyerarchy and some optimization passes. It get stuck on
+```
+19.9.5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+```
+phase, which seems to run indefinitely with no output.
+
+Latest log file has been added to the repository as `yosys.log
+
+### Detailed task list and status:
 
 - [x] rewrite enums
 - [x] rewrite typedefs
