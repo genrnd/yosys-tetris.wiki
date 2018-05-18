@@ -1,7 +1,7 @@
 
 ### To run this project:
 
-  * install Yosys and its prerequisites from latest souces at https://github.com/YosysHQ. Also see [[Installing Yosys]] and [[Our Yosys setup]] wiki pages
+  * install **Yosys** and its prerequisites from latest souces at https://github.com/YosysHQ. We work on **Yosys** commit `a728193` and external **ABC** tool commit 37504a4. See [[Installing Yosys]] and [[Our Yosys setup]] wiki pages.
   * clone project repository from https://github.com/genrnd/yosys-tetris
   * launch `run.sh` from project repository in Linux terminal
 
