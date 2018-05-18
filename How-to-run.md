@@ -8,4 +8,4 @@
 
 ### Expected compilation results
 
-Expected compilation results described in [[Project status]] wiki page
+Expected compilation results described on [[Project status]] wiki page
