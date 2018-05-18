@@ -6,4 +6,6 @@
   * launch `run.sh` from project repository in Linux terminal
   * compilation log will be stored as `yosys.log` in project root directory
 
+### Expected compilation results
+
 Expected compilation results described in [[Project status]] wiki page
