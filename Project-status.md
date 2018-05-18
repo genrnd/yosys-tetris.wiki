@@ -6,7 +6,7 @@ Currently Yosys sucessfully analyzes all project files using Verilog-2005 fronte
 ```
 phase, which seems to run indefinitely with no output.
 
-Latest log file has been added to the repository as `yosys.log`
+Compilation log file is saved as `yosys.log` in repository root directory
 
 ### Detailed task list and status:
 
