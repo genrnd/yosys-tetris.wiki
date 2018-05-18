@@ -13,4 +13,6 @@
   * after getting vqm netlist please open `yosys-tetris.qpf` project in latest Intel Quartus Lite software and launch compilation
   * resulting sof file is suitable for Intel Cyclone V chip, part number 5CGXFC7C7F23C8
 
+### Current project status
+
 Current project status is described on [[Project status]] wiki page
